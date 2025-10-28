@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Box de Sucesso – Potência Masculina</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #000;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background-color: #111;
+    }
+
+    header img {
+      display: block;
+      width: 100%;
+      max-width: 700px;
+      margin: 0 auto 30px auto;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+      transition: all 0.3s ease;
+    }
+
+    header img:hover {
+      transform: scale(1.03);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #fff;
+    }
+
+    header p {
+      color: #ccc;
+      font-size: 1.2rem;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #fff;
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+    }
+
+    /* ===== CARROSSEL FADE ===== */
+    .carousel-container {
+      position: relative;
+      max-width: 800px;
+      margin: 40px auto;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+    }
+
+    .carousel-item {
+      position: absolute;
+      width: 100%;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+      text-align: center;
+    }
+
+    .carousel-item.active {
+      opacity: 1;
+      position: relative;
+    }
+
+    .carousel-item img {
+      width: 100%;
+      max-height: 500px;
+      object-fit: cover;
+      border-radius: 15px;
+    }
+
+    .carousel-caption {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #ff0000;
+      font-size: 1.3rem;
+    }
+
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0, 0, 0, 0.5);
+      border: none;
+      color: #fff;
+      font-size: 2rem;
+      cursor: pointer;
+      padding: 10px 15px;
+      border-radius: 50%;
+      transition: 0.3s;
+      z-index: 10;
+    }
+
+    .carousel-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    .prev {
+      left: 10px;
+    }
+
+    .next {
+      right: 10px;
+    }
+
+    /* ===== SEÇÕES ===== */
+    .price {
+      text-align: center;
+      background: #111;
+      padding: 20px;
+      border-radius: 10px;
+      margin-top: 40px;
+    }
+
+    .price h3 {
+      font-size: 2rem;
+      color: #fff;
+    }
+
+    .cta {
+      display: block;
+      text-align: center;
+      background: #fff;
+      color: #000;
+      font-weight: bold;
+      padding: 15px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      margin: 30px auto;
+      max-width: 320px;
+      transition: all 0.3s ease;
+    }
+
+    .cta:hover {
+      background: #444;
+      color: #fff;
+    }
+
+    .testimonials {
+      text-align: center;
+      max-width: 900px;
+      margin: 40px auto;
+      background: #111;
+      border-radius: 10px;
+      padding: 20px;
+      color: #fff;
+    }
+
+    .testimonials img {
+      width: 100%;
+      max-width: 600px;
+      margin: 20px auto;
+      display: block;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(255,255,255,0.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+
+    .copy {
+      text-align: center;
+      line-height: 1.8;
+      background: #111;
+      padding: 40px 20px;
+      border-radius: 10px;
+      margin-bottom: 40px;
+    }
+
+    .copy h2 {
+      color: #ff0000;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    ul li {
+      background: #111;
+      padding: 15px;
+      border-left: 5px solid #fff;
+      width: 250px;
+      text-align: center;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="WhatsApp Image 2025-10-20 at 08.39.38.jpeg" alt="Box de Sucesso" />
+    <h1>BOX DE SUCESSO</h1>
+    <p><strong>Transforme sua mente e alcance o sucesso!</strong></p>
+  </header>
+
+  <!-- COPY ORIGINAL RESTAURADA -->
+  <section class="copy">
+    <h2>Box de Sucesso – Desperte o Campeão Dentro de Você</h2>
+    <p>Transforme sua mente, seus hábitos e sua vida com os 6 e-books que estão mudando a rotina de centenas de homens determinados a vencer.<br>
+    Chegou a hora de dominar sua mente, conquistar o controle e viver com propósito.</p>
+
+    <h3>📘 O que você vai receber no Box:</h3>
+    <p>🔥 <strong>1. Campeão em Vendas</strong><br>
+    Aprenda as estratégias mentais e comportamentais dos maiores vendedores do mundo.<br>
+    Transforme cada “não” em oportunidade e alcance resultados que você nunca imaginou.</p>
+
+    <p>🧠 <strong>2. Mentalidade de Sucesso</strong><br>
+    Descubra como pensar, agir e conquistar como os grandes vencedores.<br>
+    Crie uma mente inabalável, focada e resistente diante de qualquer desafio.</p>
+
+    <p>💪 <strong>3. Controle Emocional</strong><br>
+    Domine suas emoções antes que elas dominem você.<br>
+    Aprenda técnicas práticas para manter a calma, o foco e a confiança — mesmo sob pressão.</p>
+
+    <p>🚫 <strong>4. Como se Livrar da Pornografia</strong><br>
+    Libere-se de um vício silencioso que destrói energia, foco e autoestima.<br>
+    Reconstrua sua disciplina e recupere o poder da sua mente.</p>
+
+    <p>⚔️ <strong>5. 12 Regras para Manter a Disciplina</strong><br>
+    A disciplina é o alicerce de todo sucesso.<br>
+    Siga estas 12 regras práticas e mantenha-se firme nos seus objetivos — mesmo quando faltar motivação.</p>
+
+    <p>📱 <strong>6. Procrastinação e o Vício no Celular</strong><br>
+    Recupere seu tempo, foco e produtividade.<br>
+    Descubra como quebrar o ciclo da distração e construir uma rotina de alta performance.</p>
+  </section>
+
+  <!-- CARROSSEL -->
+  <section>
+    <h2>📘 O que você vai receber</h2>
+
+    <div class="carousel-container" id="carousel">
+      <div class="carousel-item active">
+        <img src="WhatsApp Image 2025-10-20 at 08.39.38 (1).jpeg" alt="Campeão em Vendas">
+        <p class="carousel-caption">📗 Campeão em Vendas</p>
+      </div>
+      <div class="carousel-item">
+        <img src="WhatsApp Image 2025-10-20 at 08.39.39.jpeg" alt="Mentalidade de Sucesso">
+        <p class="carousel-caption">🧠 Mentalidade de Sucesso</p>
+      </div>
+      <div class="carousel-item">
+        <img src="WhatsApp Image 2025-10-20 at 08.39.39 (1).jpeg" alt="Controle Emocional">
+        <p class="carousel-caption">💪 Controle Emocional</p>
+      </div>
+      <div class="carousel-item">
+        <img src="WhatsApp Image 2025-10-20 at 08.39.39 (2).jpeg" alt="Como se Livrar da Pornografia">
+        <p class="carousel-caption">🚫 Como se Livrar da Pornografia</p>
+      </div>
+      <div class="carousel-item">
+        <img src="WhatsApp Image 2025-10-20 at 08.39.39 (3).jpeg" alt="12 Regras para Manter a Disciplina">
+        <p class="carousel-caption">⚔️ 12 Regras para Manter a Disciplina</p>
+      </div>
+      <div class="carousel-item">
+        <img src="WhatsApp Image 2025-10-20 at 08.39.39 (4).jpeg" alt="Procrastinação e o Vício no Celular">
+        <p class="carousel-caption">📱 Procrastinação e o Vício no Celular</p>
+      </div>
+
+      <button class="carousel-btn prev" onclick="moveSlide(-1)">&#10094;</button>
+      <button class="carousel-btn next" onclick="moveSlide(1)">&#10095;</button>
+    </div>
+  </section>
+
+  <section class="price">
+    <h3>💰 De R$150 por apenas R$29,90</h3>
+    <a href="https://pay.cakto.com.br/gdasrrz?affiliate=pG99rY8C" class="cta">Garanta Agora o Seu Box de Sucesso</a>
+  </section>
+
+  <section class="testimonials">
+    <h2>💬 Veja o Depoimento de Alunos</h2>
+    <img src="WhatsApp Image 2025-10-20 at 14.54.23.jpeg" alt="Depoimento 1" />
+    <img src="WhatsApp Image 2025-10-20 at 14.54.24.jpeg" alt="Depoimento 2" />
+    <img src="WhatsApp Image 2025-10-20 at 14.54.24 (1).jpeg" alt="Depoimento 3" />
+  </section>
+
+  <footer>
+    &copy; 2025 Potência Masculina. Todos os direitos reservados.
+  </footer>
+
+  <script>
+    const slides = document.querySelectorAll('.carousel-item');
+    let index = 0;
+
+    function showSlide(n) {
+      slides.forEach(slide => slide.classList.remove('active'));
+      index = (n + slides.length) % slides.length;
+      slides[index].classList.add('active');
+    }
+
+    function moveSlide(step) {
+      showSlide(index + step);
+    }
+
+    // Troca automática a cada 4 segundos
+    setInterval(() => moveSlide(1), 4000);
+  </script>
+</body>
+</html>
